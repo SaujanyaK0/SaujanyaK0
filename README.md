@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Saujanya Koirala 👋
 
-<!--
-**SaujanyaK0/SaujanyaK0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Engineering student and developer passionate about building dynamic web applications and exploring the world of artificial intelligence.
 
-Here are some ideas to get you started:
+## 💻 About Me
+- 🎓 Pursuing a Bachelor of Engineering (BE) in Computer Engineering
+- 🌱 Actively learning **AI/ML** and **Full Stack Web Development**
+- 🔭 Currently focusing on **JavaScript, React, Python**, and the **MERN** stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+- **Languages:** Python, JavaScript, SQL
+- **Frontend:** React, HTML5, CSS3
+- **Backend & Databases:** Node.js, Express.js, Django, MongoDB, SQL
+- **Tools:** Git, GitHub, Jupyter Notebook
+
+## 📫 Connect with Me
+- **Email:** saujanyakoirala.080@kathford.edu.np
