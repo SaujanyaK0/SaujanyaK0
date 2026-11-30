@@ -14,5 +14,5 @@ I'm a Computer Engineering student and developer passionate about building dynam
 - **Tools:** Git, GitHub, Jupyter Notebook
 
 ## 📫 Connect with Me
-- **LinkedIn:** [://linkedin.com](https://www.linkedin.com/in/saujanyakoirala/)
+- **LinkedIn:** [://linkedin.com](https://www.://linkedin.com)
 - **Email:** saujanyakoirala.080@kathford.edu.np
